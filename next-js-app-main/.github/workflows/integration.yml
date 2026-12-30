@@ -8,7 +8,7 @@ on:
     branches: [ "main" ]
 
 jobs:
-  build:
+  build model:
 
     runs-on: ubuntu-latest
 
@@ -29,7 +29,7 @@ jobs:
     - name: "Build command"
       run: npm run build
 
-  unit-tests:
+  unit-tests model:
 
     runs-on: ubuntu-latest
 
